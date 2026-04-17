@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mithun Reddy Maddula - Web Developer</title>
+    <meta name="author" content="Mithun Reddy Maddula">
+    
+    <meta property="og:title" content="Mithun Reddy - Web Developer">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://lovable.dev/opengraph-image-p98pqg.png">
+    
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@lovable_dev">
+    <meta name="twitter:image" content="https://lovable.dev/opengraph-image-p98pqg.png">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <div class="nav-logo">Mithun Reddy Maddula</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#projects" class="nav-link">Projects</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="dark-mode-toggle" id="darkModeToggle">🌙</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="profile-image">
+                <div style="object-fit: contain;"><img src="mithun.jpg" alt=""></div>
+            </div>
+            <h1>Hi, I'm Mithun Reddy</h1>
+            <p class="hero-subtitle">Web Developer</p>
+            <p class="hero-description">
+                I craft beautiful, functional web experiences that bridge the gap between design and development. 
+                With expertise in modern technologies and a passion for clean code, I bring ideas to life.
+            </p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="scrollToSection('contact')">Get In Touch</button>
+                <button class="btn btn-secondary" onclick="scrollToSection('projects')">View My Work</button>
+            </div>
+            <div class="social-links">
+                <a href="https://github.com/mithunreddy18" class="social-link">GitHub</a>
+                <a href="https://linkedin.com/maddula-mithunreddy" class="social-link">LinkedIn</a>
+                <a href="mailto:maddulamithunreddy@gmail.com" class="social-link">Email</a>
+            </div>
+            <button class="scroll-indicator" onclick="scrollToSection('about')">
+                <span>Scroll Down</span>
+                <span class="scroll-arrow">↓</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Me</h2>
+                <div class="section-divider"></div>
+                <p>Get to know me better and what I bring to the table</p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Crafting Digital Experiences</h3>
+                    <p>
+                        I’m a recent graduate with a strong foundation in web development, specializing in building responsive and user-friendly websites. I have hands-on experience with HTML, CSS, JavaScript, and modern frameworks, and I enjoy turning ideas into functional digital experiences. I’m eager to learn, grow, and contribute to real-world projects while continuously improving my skills as a developer.
+                    </p>
+                    
+                </div>
+                
+                <div class="highlights">
+                    <div class="highlight-card">
+                        <div class="highlight-icon">🚀</div>
+                        <h4>Performance Focused</h4>
+                        <p>Optimized applications that load fast and provide smooth user experiences across all devices.</p>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon">🎨</div>
+                        <h4>Design-Minded</h4>
+                        <p>Strong eye for design with expertise in creating intuitive and aesthetically pleasing interfaces.</p>
+                    </div>
+                    <div class="highlight-card">
+                        <div class="highlight-icon">⚡</div>
+                        <h4>Modern Technologies</h4>
+                        <p>Always learning and implementing the latest tools and frameworks to stay ahead of the curve.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2>Skills & Technologies</h2>
+                <div class="section-divider"></div>
+                <p>Technologies and tools I work with to build amazing digital experiences.</p>
+            </div>
+            
+            <div class="skills-card">
+                <h3>Technical Skills & Technologies</h3>
+                <div class="skills-grid">
+                    
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">Git</span>
+                    <span class="skill-tag">JavaScript</span>
+                    <span class="skill-tag">HTML5</span>
+                    <span class="skill-tag">CSS3</span>
+                    <span class="skill-tag">C</span>
+                    
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Projects</h2>
+                <div class="section-divider"></div>
+                <p>A showcase of my recent work and the technologies behind them</p>
+            </div>
+            
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Temperature Converter</h3>
+                    <p>A simple web application that allows users to convert temperatures between Celsius, Fahrenheit, and Kelvin. Built with HTML, CSS, and JavaScript for a seamless user experience.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">JavaScript</span>
+                    </div>
+                    
+                    <div class="project-links">
+                        <a href="https://github.com/mithunreddy18/temperature-converter" class="btn btn-primary">Live Demo</a>
+                        <a href="https://temperature35.netlify.app/" class="btn btn-secondary">View Code</a>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <h3>Currency Converter</h3>
+                    <p>A simple web application that allows users to convert currencies between different denominations. Built with HTML, CSS, and JavaScript for a seamless user experience.</p>
+                    <div class="project-tech">
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">JavaScript</span>
+                        
+                    </div>
+                    <div class="project-highlights">
+                        
+                    </div>
+                    <div class="project-links">
+                        <a href="https://github.com/mithunreddy18/currency-converter" class="btn btn-primary">Live Demo</a>
+                        <a href="https://currencyconv09.netlify.app/" class="btn btn-secondary">View Code</a>
+                    </div>
+                </div>
+
+            </div>
+            
+            <div class="projects-footer">
+                <a href="https://github.com/mithunreddy18" class="btn btn-outline">View All Projects on GitHub</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="education">
+        <div class="container">
+            <div class="section-header">
+                <h2>Education & Certifications</h2>
+                <div class="section-divider"></div>
+                <p>My academic background and professional development journey</p>
+            </div>
+            
+            <div class="education-content">
+                <div class="education-section">
+                    <h3>Education</h3>
+                    <div class="education-grid">
+                        <div class="education-card">
+                            <div class="education-icon">🎓</div>
+                            <div class="education-info">
+                                <h4>Bachelor of Technology(Computer Science and Engineering)</h4>
+                                <p class="education-school">CMR Institute of Technology</p>
+                                <p class="education-location">Hyderabad, India</p>
+                                <p class="education-period">2022 - 2026</p>
+                                <ul class="education-achievements">
+                                   
+                                </ul>
+                            </div>
+                        </div>
+
+                       
+                    </div>
+                </div>
+
+                <div class="certifications-section">
+                    <h3>Certifications</h3>
+                    <div class="certifications-grid">
+                        <div class="certification-card">
+                            <div class="certification-badge">Hexart</div>
+                            <div class="certification-info">
+                                <h4>AI Foundations Certificate </h4>
+                                <p>Hexart</p>
+                                <p class="certification-year">2025</p>
+                            </div>
+                        </div>
+
+                        <div class="certification-card">
+                            <div class="certification-badge">Ecode</div>
+                            <div class="certification-info">
+                                <h4>Python Certificate</h4>
+                                <p>Ecode</p>
+                                <p class="certification-year">2025</p>
+                            </div>
+                        </div>
+
+                        
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2>Get In Touch</h2>
+                <div class="section-divider"></div>
+                <p>Let's work together to bring your ideas to life</p>
+            </div>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div>
+                            <h4>Email</h4>
+                            <a href="mailto:maddulamithunreddy@gmail.com">maddulamithunreddy@gmail.com</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📱</div>
+                        <div>
+                            <h4>Phone</h4>
+                            <a href="tel:+1234567890">+91-8008581640</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Hyderabad, India</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-social">
+                        <h4>Follow Me</h4>
+                        <div class="social-links">
+                            <a href="https://github.com/mithunreddy18" class="social-link">GitHub</a>
+                            <a href="https://linkedin.com/maddula-mithunreddy" class="social-link">LinkedIn</a>
+                            
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary">
+                        <span class="btn-text">Send Message</span>
+                        <span class="btn-loading" style="display: none;">Sending...</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
